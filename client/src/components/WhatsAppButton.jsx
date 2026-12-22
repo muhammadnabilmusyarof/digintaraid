@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import { MessageCircle } from 'lucide-react'
-import { buildWaLink } from '../utils/format'
+import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
  * WhatsAppButton — Floating button sederhana (hanya tampil di desktop/tablet
@@ -9,7 +9,7 @@ import { buildWaLink } from '../utils/format'
 function WhatsAppButton() {
   const location = useLocation()
 
-  if (location.pathname.startsWith('/admin')) {
+  if (isAdminPath(location.pathname)) {
     return null
   }
 

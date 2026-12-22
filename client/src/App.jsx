@@ -10,6 +10,7 @@ import ProductDetail from './pages/ProductDetail'
 import About from './pages/About'
 import Contact from './pages/Contact'
 import AdminDashboard from './pages/admin/AdminDashboard'
+import { ADMIN_PATH } from './utils/format'
 
 /**
  * App Component — Routing utama 1 Digintara
@@ -29,7 +30,7 @@ function App() {
           <Route path="/katalog/:id" element={<ProductDetail />} />
           <Route path="/tentang" element={<About />} />
           <Route path="/kontak" element={<Contact />} />
-          <Route path="/admin" element={<AdminDashboard />} />
+          <Route path={ADMIN_PATH} element={<AdminDashboard />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

@@ -1,6 +1,6 @@
 import { NavLink, useLocation } from 'react-router-dom'
 import { LayoutGrid, Package, Phone, MessageCircle } from 'lucide-react'
-import { buildWaLink } from '../utils/format'
+import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
  * MobileBottomNav — Navigasi bawah ringkas untuk pengguna HP
@@ -8,7 +8,7 @@ import { buildWaLink } from '../utils/format'
 export default function MobileBottomNav() {
   const location = useLocation()
 
-  if (location.pathname.startsWith('/admin')) {
+  if (isAdminPath(location.pathname)) {
     return null
   }
 

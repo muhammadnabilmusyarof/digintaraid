@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
-import { Printer, Phone, Instagram, Settings2 } from 'lucide-react'
-import { buildWaLink } from '../utils/format'
+import { Printer, Phone, Instagram } from 'lucide-react'
+import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
  * Footer — Ringkas, bersih, selaras dengan tema kertas hangat
@@ -9,7 +9,7 @@ function Footer() {
   const location = useLocation()
   const currentYear = new Date().getFullYear()
 
-  if (location.pathname.startsWith('/admin')) {
+  if (isAdminPath(location.pathname)) {
     return null
   }
 
@@ -64,13 +64,6 @@ function Footer() {
               <Instagram size={13} />
               @digintaraid
             </a>
-            <Link
-              to="/admin"
-              className="inline-flex items-center gap-1 hover:text-pine-700"
-            >
-              <Settings2 size={13} />
-              Admin
-            </Link>
           </div>
         </div>
 

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Lock, ArrowLeft, AlertCircle, KeyRound, Printer } from 'lucide-react'
 import { loginAdmin } from '../../api/products'
+import { ADMIN_PATH } from '../../utils/format'
 
 /**
  * AdminLogin — Halaman login sederhana & bersih (tanpa dark/light toggle)
@@ -29,7 +30,7 @@ export default function AdminLogin({ onLoginSuccess }) {
         if (onLoginSuccess) {
           onLoginSuccess(res.data.token)
         } else {
-          navigate('/admin')
+          navigate(ADMIN_PATH)
         }
       }
     } catch (err) {
@@ -95,12 +96,6 @@ export default function AdminLogin({ onLoginSuccess }) {
                   autoFocus
                 />
               </div>
-              <p className="text-[11px] text-muted mt-1.5">
-                Password default:{' '}
-                <code className="font-mono bg-sand px-1.5 py-0.5 rounded text-ink">
-                  admin123
-                </code>
-              </p>
             </div>
 
             <button

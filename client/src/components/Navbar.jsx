@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Menu, X, Printer, Settings2, MessageCircle } from 'lucide-react'
-import { buildWaLink } from '../utils/format'
+import { Menu, X, Printer, MessageCircle } from 'lucide-react'
+import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
  * Navbar — Sederhana, bersih, sticky di atas (tanpa dark/light toggle)
@@ -14,7 +14,7 @@ function Navbar() {
     setIsOpen(false)
   }, [location])
 
-  if (location.pathname.startsWith('/admin')) {
+  if (isAdminPath(location.pathname)) {
     return null
   }
 
@@ -69,15 +69,6 @@ function Navbar() {
 
           {/* Right Actions */}
           <div className="flex items-center gap-2">
-            <Link
-              to="/admin"
-              title="Kelola Admin"
-              aria-label="Panel Admin"
-              className="p-2 rounded-lg text-muted hover:text-pine-700 hover:bg-sand/70 transition-colors"
-            >
-              <Settings2 size={18} />
-            </Link>
-
             <a
               href={waLink}
               target="_blank"
@@ -119,15 +110,6 @@ function Navbar() {
                   </NavLink>
                 </li>
               ))}
-              <li>
-                <NavLink
-                  to="/admin"
-                  className="flex items-center gap-2 px-3.5 py-2.5 rounded-lg text-sm font-medium text-muted hover:text-ink hover:bg-sand/60"
-                >
-                  <Settings2 size={16} />
-                  Panel Admin
-                </NavLink>
-              </li>
             </ul>
           </div>
         )}

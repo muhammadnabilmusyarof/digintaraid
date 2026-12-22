@@ -152,11 +152,17 @@ function Home() {
               Belum ada kategori produk
             </p>
             <p className="text-xs text-muted mb-4">
-              Tambahkan kategori melalui halaman Admin untuk menampilkannya di sini.
+              Silakan hubungi kami via WhatsApp untuk informasi produk terbaru.
             </p>
-            <Link to="/admin" className="btn-primary">
-              Buka Panel Admin
-            </Link>
+            <a
+              href={buildWaLink('Halo DigintaraID, saya ingin bertanya tentang katalog.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-whatsapp"
+            >
+              <MessageCircle size={15} />
+              <span>Hubungi WhatsApp</span>
+            </a>
           </div>
         )}
 

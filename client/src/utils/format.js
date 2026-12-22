@@ -15,6 +15,12 @@ export const formatRupiah = (amount) => {
 export const getWaNumber = () =>
   import.meta.env.VITE_WA_NUMBER || '6281326831526'
 
+export const ADMIN_PATH =
+  import.meta.env.VITE_ADMIN_PATH || '/panel-dgt-94x'
+
+export const isAdminPath = (pathname = '') =>
+  pathname.startsWith(ADMIN_PATH)
+
 export const buildWaLink = (message) =>
   `https://wa.me/${getWaNumber()}?text=${encodeURIComponent(message)}`
 
