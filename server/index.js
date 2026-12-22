@@ -13,7 +13,7 @@ const categoryRoutes = require("./routes/categories");
 const designRoutes = require("./routes/designs");
 const uploadRoutes = require("./routes/upload");
 const authRoutes = require("./routes/auth");
-const { isSupabaseEnabled } = require("./utils/supabaseClient");
+const { supabase, isSupabaseEnabled } = require("./utils/supabaseClient");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -58,6 +58,38 @@ app.get("/api/health", (req, res) => {
     database: isSupabaseEnabled ? "Supabase" : "JSON",
     timestamp: new Date().toISOString(),
   });
+});
+
+// Keep-alive endpoint agar Supabase Free Tier tidak otomatis pause (7 hari idle)
+app.get("/api/keepalive", async (req, res) => {
+  try {
+    if (!isSupabaseEnabled) {
+      return res.json({
+        status: "OK",
+        database: "JSON",
+        pinged: false,
+        timestamp: new Date().toISOString(),
+      });
+    }
+
+    const { data, error } = await supabase
+      .from("categories")
+      .select("id")
+      .limit(1);
+
+    if (error) throw error;
+
+    res.json({
+      status: "OK",
+      database: "Supabase",
+      pinged: true,
+      rowsChecked: data?.length || 0,
+      timestamp: new Date().toISOString(),
+    });
+  } catch (error) {
+    console.error("Keep-alive error:", error.message);
+    res.status(500).json({ status: "ERROR", error: error.message });
+  }
 });
 
 // 404 handler

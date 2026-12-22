@@ -1,0 +1,23 @@
+name: Keep Supabase Alive
+
+on:
+  schedule:
+    # Jalan otomatis setiap 3 hari sekali jam 02:00 UTC (09:00 WIB)
+    - cron: '0 2 */3 * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping DigintaraID Keep-Alive Endpoint
+        env:
+          KEEPALIVE_URL: ${{ secrets.KEEPALIVE_URL }}
+        run: |
+          if [ -z "$KEEPALIVE_URL" ]; then
+            echo "KEEPALIVE_URL secret belum diset di GitHub (Vercel Cron tetap aktif lewat vercel.json)."
+            exit 0
+          fi
+          echo "Pinging $KEEPALIVE_URL ..."
+          curl --fail --show-error --silent "$KEEPALIVE_URL"
+          echo ""
