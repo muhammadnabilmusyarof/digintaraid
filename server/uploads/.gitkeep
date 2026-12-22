@@ -1,0 +1,6 @@
+Folder ini digunakan untuk menyimpan gambar produk yang diupload.
+
+Gambar yang diupload melalui endpoint POST /api/upload akan tersimpan di sini.
+Format yang didukung: JPG, PNG, WebP (max 5MB per file)
+
+Akses gambar via: http://localhost:5000/uploads/nama-file.jpg

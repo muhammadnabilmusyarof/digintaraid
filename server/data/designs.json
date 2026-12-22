@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dsg-001",
+    "code": "LNY-01",
+    "title": "Minimalis Korporat Teal",
+    "category": "Paket Lanyard",
+    "image": "https://picsum.photos/seed/lny-dsg1/600/800",
+    "description": "Desain lanyard & ID card bersih untuk perusahaan, instansi, dan startup modern.",
+    "tags": ["Korporat", "Minimalis", "2 Sisi"],
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-002",
+    "code": "LNY-02",
+    "title": "Event & Festival Bold",
+    "category": "Paket Lanyard",
+    "image": "https://picsum.photos/seed/lny-dsg2/600/800",
+    "description": "Cocok untuk panitia seminar, konser, workshop, dan kepanitiaan kampus.",
+    "tags": ["Event", "Panitia", "Full Color"],
+    "createdAt": "2025-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-003",
+    "code": "LNY-03",
+    "title": "Classic Monochrome",
+    "category": "Paket Lanyard",
+    "image": "https://picsum.photos/seed/lny-dsg3/600/800",
+    "description": "Nuansa hitam-putih elegan dengan aksen tipografi tegas dan foto vertikal.",
+    "tags": ["Monochrome", "Elegan"],
+    "createdAt": "2025-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-004",
+    "code": "BNR-01",
+    "title": "Banner Promo Grand Opening",
+    "category": "Banner",
+    "image": "https://picsum.photos/seed/bnr-dsg1/600/800",
+    "description": "Template spanduk pembukaan toko dengan hierarki judul dan info promo yang mudah dibaca dari jauh.",
+    "tags": ["Promo", "Toko", "Outdoor"],
+    "createdAt": "2025-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-005",
+    "code": "BNR-02",
+    "title": "Banner Kuliner & Menu Warung",
+    "category": "Banner",
+    "image": "https://picsum.photos/seed/bnr-dsg2/600/800",
+    "description": "Tata letak menu makanan/minuman dengan slot foto produk dan daftar harga rapi.",
+    "tags": ["Kuliner", "UMKM", "Menu"],
+    "createdAt": "2025-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-006",
+    "code": "BNR-03",
+    "title": "X-Banner Event & Seminar",
+    "category": "Banner",
+    "image": "https://picsum.photos/seed/bnr-dsg3/600/800",
+    "description": "Desain vertikal 60x160 cm rapi untuk booth pameran, registrasi, dan seminar.",
+    "tags": ["X-Banner", "Seminar", "Vertikal"],
+    "createdAt": "2025-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-007",
+    "code": "DOC-01",
+    "title": "Cover Laporan / Proposal Formal",
+    "category": "Cetak Dokumen",
+    "image": "https://picsum.photos/seed/doc-dsg1/600/800",
+    "description": "Referensi layout cover laporan kegiatan, proposal bisnis, dan dokumen resmi.",
+    "tags": ["Cover", "Formal", "A4"],
+    "createdAt": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-008",
+    "code": "DOC-02",
+    "title": "Cover Modul & Buku Pelatihan",
+    "category": "Cetak Dokumen",
+    "image": "https://picsum.photos/seed/doc-dsg2/600/800",
+    "description": "Tampilan cover bersih untuk modul kursus, buku panduan, dan handout seminar.",
+    "tags": ["Modul", "Spiral", "Buku"],
+    "createdAt": "2025-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-009",
+    "code": "DOC-03",
+    "title": "Template Company Profile Singkat",
+    "category": "Cetak Dokumen",
+    "image": "https://picsum.photos/seed/doc-dsg3/600/800",
+    "description": "Gaya editorial rapi untuk cetak profil usaha dalam format A4 warna penuh.",
+    "tags": ["Company Profile", "Warna"],
+    "createdAt": "2025-01-09T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-010",
+    "code": "DSG-01",
+    "title": "Gaya Logo Wordmark Bersih",
+    "category": "Jasa Design",
+    "image": "https://picsum.photos/seed/des-dsg1/600/800",
+    "description": "Eksplorasi logo berbasis tipografi untuk brand kopi, fashion, atau jasa kreatif.",
+    "tags": ["Logo", "Wordmark", "Minimalis"],
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-011",
+    "code": "DSG-02",
+    "title": "Poster Promosi Editorial",
+    "category": "Jasa Design",
+    "image": "https://picsum.photos/seed/des-dsg2/600/800",
+    "description": "Komposisi poster acara/produk bergaya majalah dengan kontras teks kuat.",
+    "tags": ["Poster", "Editorial", "Promosi"],
+    "createdAt": "2025-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "dsg-012",
+    "code": "DSG-03",
+    "title": "Feed Instagram Produk UMKM",
+    "category": "Jasa Design",
+    "image": "https://picsum.photos/seed/des-dsg3/600/800",
+    "description": "Desain konten media sosial seragam agar etalase brand lebih meyakinkan.",
+    "tags": ["Sosmed", "UMKM", "Branding"],
+    "createdAt": "2025-01-12T00:00:00.000Z"
+  }
+]

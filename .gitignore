@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+dist/
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (produk asli — jangan commit)
+server/uploads/*
+!server/uploads/.gitkeep

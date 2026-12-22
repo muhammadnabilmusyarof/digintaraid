@@ -1,0 +1,360 @@
+[
+  {
+    "id": "prod-lanyard-01",
+    "name": "Paket Lanyard Lengkap (ID Card + Kalung + Frame)",
+    "category": "Paket Lanyard",
+    "productType": "lanyard",
+    "description": "Paket siap pakai untuk kantor, instansi, sekolah, dan komunitas. Sudah termasuk cetak ID Card PVC tebal, kalung lanyard custom full color, serta frame holder pelindung ID Card.",
+    "price": "Mulai dari Rp 20.000 / set",
+    "basePrice": 28000,
+    "image": "https://picsum.photos/seed/lanyard-pack1/600/800",
+    "images": [
+      "https://picsum.photos/seed/lanyard-pack1/600/800",
+      "https://picsum.photos/seed/lanyard-pack2/600/800"
+    ],
+    "packageItems": [
+      "ID Card PVC 0.76mm (Cetak 2 Sisi)",
+      "Kalung Lanyard Custom + Pengait Kait Besi",
+      "Frame / Holder ID Card"
+    ],
+    "lanyardOptions": [
+      { "label": "Tissue 2 cm (Full Color 2 Sisi)", "extraPrice": 0 },
+      { "label": "Tissue 2.5 cm (Full Color 2 Sisi)", "extraPrice": 3000 },
+      { "label": "Nylon / Polyester 2 cm (Sablon / Print)", "extraPrice": -2000 }
+    ],
+    "idCardOptions": [
+      { "label": "PVC Tebal 0.76mm (2 Sisi)", "extraPrice": 0 },
+      { "label": "PVC RFID / Mifare Ready", "extraPrice": 10000 }
+    ],
+    "frameOptions": [
+      { "label": "Plastik Mika Bening (1 Sisi)", "extraPrice": 0 },
+      { "label": "Hardcase Plastik Warna (2 Slot)", "extraPrice": 3000 },
+      { "label": "Kulit Sintetis + Slot Belakang", "extraPrice": 7000 }
+    ],
+    "tierPrices": [
+      { "minQty": 1, "maxQty": 9, "price": 32000 },
+      { "minQty": 10, "maxQty": 49, "price": 27000 },
+      { "minQty": 50, "maxQty": 99, "price": 23000 },
+      { "minQty": 100, "maxQty": 9999, "price": 20000 }
+    ],
+    "specifications": {
+      "Isi Paket": "ID Card + Kalung Lanyard + Frame",
+      "Panjang Kalung": "± 90 cm (keliling), lebar 2 cm / 2.5 cm",
+      "Ukuran ID Card": "8.6 x 5.4 cm (standar ATM / KTP)",
+      "Stopper": "Termasuk stopper lepas-pasang",
+      "Estimasi Pengerjaan": "2–4 hari kerja"
+    },
+    "featured": true,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "prod-lanyard-02",
+    "name": "Paket Lanyard Event & Panitia",
+    "category": "Paket Lanyard",
+    "productType": "lanyard",
+    "description": "Solusi hemat untuk kebutuhan seminar, workshop, konser, dan kepanitiaan. Warna cetak cerah, nyaman dipakai seharian, dan bisa beda nama/divisi per peserta.",
+    "price": "Mulai dari Rp 16.000 / set",
+    "basePrice": 22000,
+    "image": "https://picsum.photos/seed/lanyard-event1/600/800",
+    "images": [
+      "https://picsum.photos/seed/lanyard-event1/600/800",
+      "https://picsum.photos/seed/lanyard-event2/600/800"
+    ],
+    "packageItems": [
+      "ID Card Event / Nametag (Data Variabel Nama)",
+      "Kalung Lanyard Print Full Color",
+      "Plastik Mika / Holder Event"
+    ],
+    "lanyardOptions": [
+      { "label": "Tissue 2 cm (Full Color 2 Sisi)", "extraPrice": 0 },
+      { "label": "Tissue 1.5 cm (Ringkas)", "extraPrice": -2000 }
+    ],
+    "idCardOptions": [
+      { "label": "PVC Tipis 0.5mm", "extraPrice": 0 },
+      { "label": "Art Carton 260gr + Laminasi", "extraPrice": -3000 },
+      { "label": "PVC Tebal 0.76mm", "extraPrice": 3000 }
+    ],
+    "frameOptions": [
+      { "label": "Plastik Mika Bening (Ukuran B2/B3)", "extraPrice": 0 },
+      { "label": "Hardcase Plastik Transparan", "extraPrice": 2500 }
+    ],
+    "tierPrices": [
+      { "minQty": 10, "maxQty": 49, "price": 22000 },
+      { "minQty": 50, "maxQty": 99, "price": 19000 },
+      { "minQty": 100, "maxQty": 9999, "price": 16000 }
+    ],
+    "specifications": {
+      "Isi Paket": "Nametag/ID Card + Lanyard + Mika",
+      "Custom Nama": "Mendukung data Excel per peserta",
+      "Minimal Order": "10 set",
+      "Estimasi Pengerjaan": "2–3 hari kerja"
+    },
+    "featured": false,
+    "createdAt": "2025-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "prod-banner-01",
+    "name": "Banner & Spanduk Flexi Custom Ukuran",
+    "category": "Banner",
+    "productType": "banner",
+    "description": "Cetak banner dan spanduk outdoor/indoor dengan warna tajam dan tahan cuaca. Pilih ukuran standar yang tersedia atau masukkan dimensi custom panjang × lebar sesuai kebutuhan lokasi Anda.",
+    "price": "Rp 25.000 / m² (1×1 m)",
+    "basePrice": 25000,
+    "image": "https://picsum.photos/seed/banner-flexi1/600/800",
+    "images": [
+      "https://picsum.photos/seed/banner-flexi1/600/800",
+      "https://picsum.photos/seed/banner-flexi2/600/800"
+    ],
+    "dimensionOptions": [
+      { "label": "1 × 1 meter", "width": 1, "height": 1, "unit": "m", "price": 25000 },
+      { "label": "2 × 1 meter", "width": 2, "height": 1, "unit": "m", "price": 50000 },
+      { "label": "3 × 1 meter", "width": 3, "height": 1, "unit": "m", "price": 75000 },
+      { "label": "4 × 1 meter", "width": 4, "height": 1, "unit": "m", "price": 100000 },
+      { "label": "2 × 1.5 meter", "width": 2, "height": 1.5, "unit": "m", "price": 75000 }
+    ],
+    "customDimension": {
+      "enabled": true,
+      "pricePerSqm": 25000,
+      "minArea": 1,
+      "unit": "m",
+      "note": "Harga tertera untuk hitungan per 1×1 meter (1 m²). Pembulatan minimal 1 m²."
+    },
+    "materialOptions": [
+      { "label": "Flexi China 280gr (Standar)", "pricePerSqm": 25000 },
+      { "label": "Flexi China 340gr (Lebih Tebal)", "pricePerSqm": 32000 },
+      { "label": "Flexi Korea 440gr (Halus & Awet)", "pricePerSqm": 45000 }
+    ],
+    "finishingOptions": [
+      "Mata Ayam / Ring (4 sudut)",
+      "Mata Ayam Keliling (tiap 50 cm)",
+      "Selongsong (lubang pipa atas/bawah)",
+      "Lipat Lem Polos",
+      "Potong Pas (tanpa lebihan)"
+    ],
+    "specifications": {
+      "Tipe Cetak": "Outdoor / Indoor High-Res",
+      "Resolusi": "720 – 1440 dpi",
+      "Harga Acuan": "Rp 25.000 per 1 × 1 meter (Flexi 280gr)",
+      "Estimasi Pengerjaan": "1 hari kerja (bisa ditunggu/sameday)"
+    },
+    "featured": true,
+    "createdAt": "2025-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "prod-banner-02",
+    "name": "X-Banner & Roll Up Banner (Set Stand)",
+    "category": "Banner",
+    "productType": "banner",
+    "description": "Display berdiri praktis untuk toko, booth pameran, kasir, dan acara seminar. Sudah termasuk cetak dan rangka stand siap pasang.",
+    "price": "Mulai dari Rp 75.000 / set",
+    "basePrice": 75000,
+    "image": "https://picsum.photos/seed/xbanner-set1/600/800",
+    "images": [
+      "https://picsum.photos/seed/xbanner-set1/600/800",
+      "https://picsum.photos/seed/xbanner-set2/600/800"
+    ],
+    "dimensionOptions": [
+      { "label": "X-Banner 60 × 160 cm", "width": 60, "height": 160, "unit": "cm", "price": 75000 },
+      { "label": "X-Banner 80 × 180 cm", "width": 80, "height": 180, "unit": "cm", "price": 115000 },
+      { "label": "Roll Up Banner 60 × 160 cm", "width": 60, "height": 160, "unit": "cm", "price": 185000 },
+      { "label": "Roll Up Banner 85 × 200 cm", "width": 85, "height": 200, "unit": "cm", "price": 235000 }
+    ],
+    "customDimension": {
+      "enabled": false,
+      "pricePerSqm": 0,
+      "minArea": 1,
+      "unit": "cm",
+      "note": "Ukuran mengikuti standar rangka stand."
+    },
+    "materialOptions": [
+      { "label": "Flexi China 340gr", "extraPrice": 0 },
+      { "label": "Albatros (Halus Doft / Indoor)", "extraPrice": 20000 },
+      { "label": "Flexi Korea 440gr", "extraPrice": 15000 }
+    ],
+    "finishingOptions": [
+      "Lengkap dengan Stand + Tas",
+      "Cetak Ulang Saja (tanpa stand, diskon)"
+    ],
+    "specifications": {
+      "Rangka": "Fiber / Aluminium Kokoh",
+      "Kelengkapan": "Banner + Stand + Sarung/Tas",
+      "Penggunaan": "Indoor & Semi-Outdoor",
+      "Estimasi Pengerjaan": "1–2 hari kerja"
+    },
+    "featured": false,
+    "createdAt": "2025-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "prod-doc-01",
+    "name": "Cetak Dokumen A4 / F4 / A3 (HP & Warna)",
+    "category": "Cetak Dokumen",
+    "productType": "document",
+    "description": "Layanan print dokumen cepat dan rapi untuk tugas, skripsi, proposal kantor, modul pelatihan, maupun company profile. Bisa hitam putih atau warna penuh.",
+    "price": "Mulai dari Rp 500 / lembar",
+    "basePrice": 500,
+    "image": "https://picsum.photos/seed/doc-print1/600/800",
+    "images": [
+      "https://picsum.photos/seed/doc-print1/600/800",
+      "https://picsum.photos/seed/doc-print2/600/800"
+    ],
+    "paperSizes": [
+      { "label": "A4 (21 × 29.7 cm)", "extraPrice": 0 },
+      { "label": "F4 / Folio (21.5 × 33 cm)", "extraPrice": 100 },
+      { "label": "A3 (29.7 × 42 cm)", "extraPrice": 2500 }
+    ],
+    "paperTypes": [
+      { "label": "HVS 70gr (Ekonomis)", "extraPrice": 0 },
+      { "label": "HVS 80gr (Standar Rapi)", "extraPrice": 150 },
+      { "label": "HVS 100gr (Tebal)", "extraPrice": 400 },
+      { "label": "Art Paper 120gr (Mengkilap)", "extraPrice": 1500 }
+    ],
+    "printModes": [
+      { "label": "Hitam Putih (1 Sisi)", "pricePerSheet": 500 },
+      { "label": "Hitam Putih (Bolak-balik)", "pricePerSheet": 800 },
+      { "label": "Warna Standar (Teks/Grafik)", "pricePerSheet": 1500 },
+      { "label": "Warna Full Block / Foto", "pricePerSheet": 3000 }
+    ],
+    "bindingOptions": [
+      { "label": "Tanpa Jilid (Lepasan)", "extraPrice": 0 },
+      { "label": "Staples Pojok / Tengah", "extraPrice": 1000 },
+      { "label": "Jilid Lakban (Plastik + Bufalo)", "extraPrice": 5000 },
+      { "label": "Jilid Spiral Kawat", "extraPrice": 12000 },
+      { "label": "Jilid Soft Cover Lem Panas", "extraPrice": 15000 },
+      { "label": "Jilid Hard Cover", "extraPrice": 35000 }
+    ],
+    "specifications": {
+      "Format File": "PDF (disarankan), DOCX, PPTX",
+      "Kualitas": "Tinta Tajam / Laser Print",
+      "Estimasi Pengerjaan": "Bisa ditunggu / 1 hari kerja"
+    },
+    "featured": true,
+    "createdAt": "2025-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "prod-doc-02",
+    "name": "Cetak Modul, Proposal & Company Profile",
+    "category": "Cetak Dokumen",
+    "productType": "document",
+    "description": "Paket cetak dokumen profesional untuk presentasi bisnis, modul workshop, dan handbook peserta lengkap dengan cover tebal dan finishing jilid rapi.",
+    "price": "Mulai dari Rp 1.500 / lembar",
+    "basePrice": 1500,
+    "image": "https://picsum.photos/seed/doc-modul1/600/800",
+    "images": [
+      "https://picsum.photos/seed/doc-modul1/600/800"
+    ],
+    "paperSizes": [
+      { "label": "A4 (21 × 29.7 cm)", "extraPrice": 0 },
+      { "label": "A5 / Booklet (14.8 × 21 cm)", "extraPrice": -300 }
+    ],
+    "paperTypes": [
+      { "label": "HVS 80gr", "extraPrice": 0 },
+      { "label": "HVS 100gr", "extraPrice": 300 },
+      { "label": "Art Paper 150gr", "extraPrice": 1500 }
+    ],
+    "printModes": [
+      { "label": "Hitam Putih (Bolak-balik)", "pricePerSheet": 800 },
+      { "label": "Warna Standar (1 Sisi)", "pricePerSheet": 1500 },
+      { "label": "Warna Full (Bolak-balik)", "pricePerSheet": 2800 }
+    ],
+    "bindingOptions": [
+      { "label": "Jilid Spiral Kawat", "extraPrice": 12000 },
+      { "label": "Soft Cover Lem Panas", "extraPrice": 15000 },
+      { "label": "Staples Tengah (Booklet)", "extraPrice": 3000 }
+    ],
+    "specifications": {
+      "Cover": "Art Carton 260gr (opsional laminasi)",
+      "Minimal Order": "1 eksemplar",
+      "Estimasi Pengerjaan": "1–2 hari kerja"
+    },
+    "featured": false,
+    "createdAt": "2025-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "prod-design-01",
+    "name": "Jasa Design Banner, Lanyard & ID Card",
+    "category": "Jasa Design",
+    "productType": "design",
+    "description": "Belum punya file siap cetak? Tim kami bantu buatkan desain rapi, proporsional, dan siap naik cetak untuk spanduk, X-Banner, kalung lanyard, maupun ID card.",
+    "price": "Mulai dari Rp 35.000",
+    "basePrice": 35000,
+    "image": "https://picsum.photos/seed/design-lay1/600/800",
+    "images": [
+      "https://picsum.photos/seed/design-lay1/600/800",
+      "https://picsum.photos/seed/design-lay2/600/800"
+    ],
+    "packages": [
+      {
+        "name": "Paket Cepat (Layout Cetak)",
+        "price": 35000,
+        "revisions": "2× revisi minor",
+        "turnaround": "1 hari kerja",
+        "deliverables": "File siap cetak (PDF/JPG HD)"
+      },
+      {
+        "name": "Paket Standar (Custom Konsep)",
+        "price": 75000,
+        "revisions": "3× revisi",
+        "turnaround": "1–2 hari kerja",
+        "deliverables": "PDF Print-Ready + PNG + JPG"
+      },
+      {
+        "name": "Paket Lengkap + File Master",
+        "price": 125000,
+        "revisions": "5× revisi",
+        "turnaround": "2 hari kerja",
+        "deliverables": "File Master (AI/CDR/PSD) + PDF + PNG"
+      }
+    ],
+    "specifications": {
+      "Bonus": "Gratis penyesuaian ukuran bila cetak di 1 Digintara",
+      "Format Output": "CMYK 300 DPI siap cetak",
+      "Konsultasi": "Gratis via WhatsApp"
+    },
+    "featured": true,
+    "createdAt": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "prod-design-02",
+    "name": "Jasa Design Logo & Identitas Brand",
+    "category": "Jasa Design",
+    "productType": "design",
+    "description": "Bangun identitas visual yang bersih dan mudah diingat untuk usaha, UMKM, komunitas, atau acara Anda.",
+    "price": "Mulai dari Rp 150.000",
+    "basePrice": 150000,
+    "image": "https://picsum.photos/seed/design-logo1/600/800",
+    "images": [
+      "https://picsum.photos/seed/design-logo1/600/800",
+      "https://picsum.photos/seed/design-logo2/600/800"
+    ],
+    "packages": [
+      {
+        "name": "Paket Basic",
+        "price": 150000,
+        "revisions": "2× revisi",
+        "turnaround": "2–3 hari kerja",
+        "deliverables": "2 konsep awal, PNG transparan + JPG HD"
+      },
+      {
+        "name": "Paket Brand",
+        "price": 300000,
+        "revisions": "4× revisi",
+        "turnaround": "3–5 hari kerja",
+        "deliverables": "3 konsep, file vektor (AI/EPS/PDF) + palet warna"
+      },
+      {
+        "name": "Paket Lengkap",
+        "price": 500000,
+        "revisions": "Revisi fleksibel",
+        "turnaround": "5–7 hari kerja",
+        "deliverables": "Logo + Mini Brand Guideline + Desain Kartu Nama/ID Card"
+      }
+    ],
+    "specifications": {
+      "Hak Pakai": "100% milik klien setelah pelunasan",
+      "Format Master": "PDF, SVG/AI/CDR, PNG, JPG",
+      "Pengiriman": "Link Drive / WhatsApp"
+    },
+    "featured": false,
+    "createdAt": "2025-01-08T00:00:00.000Z"
+  }
+]

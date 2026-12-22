@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cat-lanyard",
+    "name": "Paket Lanyard",
+    "slug": "paket-lanyard",
+    "description": "Paket lengkap ID Card PVC + Kalung Lanyard + Frame ID Card untuk kantor, event, sekolah, dan komunitas.",
+    "image": "https://picsum.photos/seed/cat-lanyard/600/800",
+    "productType": "lanyard",
+    "sortOrder": 1,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-banner",
+    "name": "Banner",
+    "slug": "banner",
+    "description": "Cetak spanduk, banner toko, X-Banner, dan Roll Up Banner dengan pilihan dimensi ukuran & bahan.",
+    "image": "https://picsum.photos/seed/cat-banner/600/800",
+    "productType": "banner",
+    "sortOrder": 2,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-document",
+    "name": "Cetak Dokumen",
+    "slug": "cetak-dokumen",
+    "description": "Print dokumen A4, F4, A3 hitam putih atau warna, lengkap dengan pilihan kertas dan jilid rapi.",
+    "image": "https://picsum.photos/seed/cat-document/600/800",
+    "productType": "document",
+    "sortOrder": 3,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-design",
+    "name": "Jasa Design",
+    "slug": "jasa-design",
+    "description": "Jasa desain logo, layout banner, ID card & lanyard, poster promosi, dan kebutuhan visual bisnis.",
+    "image": "https://picsum.photos/seed/cat-design/600/800",
+    "productType": "design",
+    "sortOrder": 4,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  }
+]
