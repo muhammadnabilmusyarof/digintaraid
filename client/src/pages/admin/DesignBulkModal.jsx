@@ -6,7 +6,7 @@ import {
   AlertCircle,
   Loader2,
   Trash2,
-  Images,
+  Image,
 } from 'lucide-react'
 import { uploadImage, createDesign } from '../../api/products'
 
@@ -261,7 +261,7 @@ export default function DesignBulkModal({
               onChange={handleFileChange}
               disabled={running}
             />
-            <Images size={28} className="mx-auto text-pine-600 mb-2" />
+            <Image size={28} className="mx-auto text-pine-600 mb-2" />
             <p className="text-xs sm:text-sm font-semibold text-ink">
               Klik untuk pilih banyak gambar, atau tarik & lepas ke sini
             </p>
