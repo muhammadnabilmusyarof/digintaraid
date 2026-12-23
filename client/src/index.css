@@ -1,4 +1,4 @@
-/* Global Styles — 1 Digintara (Warm Paper + Deep Pine + Copper) */
+/* Global Styles — DigintaraID (Biru Gen Z) */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -14,8 +14,8 @@
 
   body {
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    background-color: #F6F3EE;
-    color: #1C2522;
+    background-color: #F4F8FF;
+    color: #0F172A;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -28,18 +28,18 @@
     background: transparent;
   }
   ::-webkit-scrollbar-thumb {
-    background: #CFC7BA;
+    background: #B8CBE8;
     border-radius: 999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #1B4D45;
+    background: #2563EB;
   }
 }
 
 @layer components {
   /* Skeleton loading */
   .skeleton {
-    background: linear-gradient(90deg, #ECE6DC 25%, #E3DBD0 50%, #ECE6DC 75%);
+    background: linear-gradient(90deg, #E6EEFA 25%, #DBE7FA 50%, #E6EEFA 75%);
     background-size: 200% 100%;
     animation: shimmer 1.5s infinite;
   }

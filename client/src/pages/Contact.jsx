@@ -19,7 +19,7 @@ function Contact() {
           Pemesanan, konsultasi ukuran, bahan, dan pengiriman dilakukan langsung melalui WhatsApp.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
           <div className="surface-card p-5 flex flex-col justify-between">
             <div>
               <div className="w-10 h-10 rounded-xl bg-wa-500/10 text-wa-500 flex items-center justify-center mb-3">
@@ -61,6 +61,27 @@ function Contact() {
               Buka Instagram
             </a>
           </div>
+
+          <div className="surface-card p-5 flex flex-col justify-between">
+            <div>
+              <div className="w-10 h-10 rounded-xl bg-pine-50 text-pine-600 flex items-center justify-center mb-3 font-bold text-sm">
+                TT
+              </div>
+              <h2 className="font-bold text-ink text-sm">TikTok</h2>
+              <p className="font-mono text-sm text-ink mt-1">@digintara.id</p>
+              <p className="text-xs text-muted mt-1 mb-4">
+                Lihat video proses produksi & hasil cetak kami.
+              </p>
+            </div>
+            <a
+              href="https://www.tiktok.com/@digintara.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline w-full text-xs"
+            >
+              Buka TikTok
+            </a>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -88,9 +109,12 @@ function Contact() {
           <div className="surface-card p-5">
             <div className="flex items-center gap-2 mb-3">
               <MapPin size={16} className="text-pine-600" />
-              <h3 className="font-bold text-sm text-ink">Pengiriman & File</h3>
+              <h3 className="font-bold text-sm text-ink">Alamat Produksi & Pengiriman</h3>
             </div>
             <ul className="space-y-2 text-xs text-muted leading-relaxed">
+              <li>
+                • <strong className="text-ink">Alamat Produksi:</strong> Toroh, Grobogan, Jawa Tengah, Kode Pos <span className="font-mono text-ink">58171</span>.
+              </li>
               <li>• Melayani pengiriman ke seluruh Indonesia via ekspedisi.</li>
               <li>• File siap cetak disarankan format PDF, AI, CDR, PSD, atau JPG/PNG resolusi tinggi (300 DPI).</li>
               <li>• Belum punya file? Pilih referensi di <strong className="text-ink">Katalog Design</strong> masing-masing kategori.</li>

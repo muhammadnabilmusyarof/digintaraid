@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { Printer, Phone, Instagram } from 'lucide-react'
+import { Printer, Phone, Instagram, MapPin } from 'lucide-react'
 import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
@@ -29,6 +29,10 @@ function Footer() {
             </Link>
             <p className="text-xs text-muted max-w-xs">
               Paket Lanyard, Banner, Cetak Dokumen, dan Jasa Design. Order mudah langsung via WhatsApp.
+            </p>
+            <p className="text-[11px] text-muted mt-1.5 flex items-center gap-1">
+              <MapPin size={12} className="text-pine-600 shrink-0" />
+              <span>Alamat Produksi: Toroh, Grobogan, Jawa Tengah 58171</span>
             </p>
           </div>
 
@@ -63,6 +67,14 @@ function Footer() {
             >
               <Instagram size={13} />
               @digintaraid
+            </a>
+            <a
+              href="https://www.tiktok.com/@digintara.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 hover:text-pine-700"
+            >
+              TikTok @digintara.id
             </a>
           </div>
         </div>
