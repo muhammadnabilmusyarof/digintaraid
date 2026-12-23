@@ -14,6 +14,7 @@ import {
   CheckCircle2,
   AlertCircle,
   RefreshCw,
+  Upload,
 } from 'lucide-react'
 import {
   getProducts,
@@ -35,6 +36,7 @@ import AdminLogin from './AdminLogin'
 import ProductFormModal from './ProductFormModal'
 import CategoryFormModal from './CategoryFormModal'
 import DesignFormModal from './DesignFormModal'
+import DesignBulkModal from './DesignBulkModal'
 import DeleteConfirmModal from './DeleteConfirmModal'
 
 /**
@@ -65,6 +67,7 @@ export default function AdminDashboard() {
   const [productModal, setProductModal] = useState({ open: false, data: null })
   const [categoryModal, setCategoryModal] = useState({ open: false, data: null })
   const [designModal, setDesignModal] = useState({ open: false, data: null })
+  const [bulkDesignOpen, setBulkDesignOpen] = useState(false)
   const [deleteTarget, setDeleteTarget] = useState(null) // { kind, item }
 
   const [toast, setToast] = useState(null)
@@ -339,13 +342,22 @@ export default function AdminDashboard() {
             </button>
           )}
           {activeTab === 'designs' && (
-            <button
-              onClick={() => setDesignModal({ open: true, data: null })}
-              className="btn-primary text-xs sm:text-sm self-start sm:self-auto"
-            >
-              <Plus size={16} />
-              <span>Tambah Design</span>
-            </button>
+            <div className="flex items-center gap-2 self-start sm:self-auto">
+              <button
+                onClick={() => setBulkDesignOpen(true)}
+                className="btn-outline text-xs sm:text-sm"
+              >
+                <Upload size={15} />
+                <span>Upload Massal</span>
+              </button>
+              <button
+                onClick={() => setDesignModal({ open: true, data: null })}
+                className="btn-primary text-xs sm:text-sm"
+              >
+                <Plus size={16} />
+                <span>Tambah Design</span>
+              </button>
+            </div>
           )}
         </div>
 
@@ -655,6 +667,19 @@ export default function AdminDashboard() {
           onClose={() => setDesignModal({ open: false, data: null })}
           onSubmit={handleSaveDesign}
           loading={saving}
+        />
+      )}
+
+      {bulkDesignOpen && (
+        <DesignBulkModal
+          categories={categories}
+          defaultCategory={selectedCategory !== 'Semua' ? selectedCategory : ''}
+          token={token}
+          onClose={() => setBulkDesignOpen(false)}
+          onComplete={(count) => {
+            showToast(`${count} design berhasil diupload massal.`)
+            loadAll()
+          }}
         />
       )}
 
