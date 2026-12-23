@@ -6,6 +6,7 @@ import MobileBottomNav from './components/MobileBottomNav'
 import Home from './pages/Home'
 import CategoryPage from './pages/CategoryPage'
 import Catalog from './pages/Catalog'
+import Designs from './pages/Designs'
 import ProductDetail from './pages/ProductDetail'
 import About from './pages/About'
 import Contact from './pages/Contact'
@@ -27,6 +28,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/kategori/:slug" element={<CategoryPage />} />
           <Route path="/katalog" element={<Catalog />} />
+          <Route path="/design" element={<Designs />} />
           <Route path="/katalog/:id" element={<ProductDetail />} />
           <Route path="/tentang" element={<About />} />
           <Route path="/kontak" element={<Contact />} />

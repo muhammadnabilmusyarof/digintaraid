@@ -1,5 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom'
-import { LayoutGrid, Package, Phone, MessageCircle } from 'lucide-react'
+import { LayoutGrid, Package, Palette, MessageCircle } from 'lucide-react'
 import { buildWaLink, isAdminPath } from '../utils/format'
 
 /**
@@ -19,7 +19,7 @@ export default function MobileBottomNav() {
   const navItems = [
     { to: '/', label: 'Kategori', icon: LayoutGrid, end: true },
     { to: '/katalog', label: 'Produk', icon: Package, end: false },
-    { to: '/kontak', label: 'Kontak', icon: Phone, end: false },
+    { to: '/design', label: 'Design', icon: Palette, end: false },
   ]
 
   return (
