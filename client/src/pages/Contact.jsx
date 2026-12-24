@@ -47,13 +47,13 @@ function Contact() {
                 <Instagram size={20} />
               </div>
               <h2 className="font-bold text-ink text-sm">Instagram</h2>
-              <p className="font-mono text-sm text-ink mt-1">@digintaraid</p>
+              <p className="font-mono text-sm text-ink mt-1">@digintara_id</p>
               <p className="text-xs text-muted mt-1 mb-4">
                 Lihat hasil cetak terbaru & contoh katalog design.
               </p>
             </div>
             <a
-              href="https://instagram.com/digintaraid"
+              href="https://instagram.com/digintara_id"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline w-full text-xs"

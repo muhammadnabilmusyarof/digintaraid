@@ -60,13 +60,13 @@ function Footer() {
               WhatsApp
             </a>
             <a
-              href="https://instagram.com/digintaraid"
+              href="https://instagram.com/digintara_id"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 hover:text-pine-700"
             >
               <Instagram size={13} />
-              @digintaraid
+              @digintara_id
             </a>
             <a
               href="https://www.tiktok.com/@digintara.id"
